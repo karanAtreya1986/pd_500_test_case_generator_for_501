@@ -1,4 +1,4 @@
-<![CDATA[<div align="center">
+<div align="center">
 
 # 🧪 AI Test Case Generator
 
@@ -388,4 +388,3 @@ Instead of relying solely on the LLM's training data, **Stage 3** uses RAG to:
 **Built with ❤️ using Langflow, Groq & AstraDB**
 
 </div>
-]]>
